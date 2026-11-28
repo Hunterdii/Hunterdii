@@ -36,7 +36,7 @@
 </p></h2>
 <!--💻Big SVG Coding-->
   <a href="https://github.com/Hunterdii">
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="255"></a>
+<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="245"></a>
 
 <!--💫 About Me-->
 
