@@ -57,25 +57,27 @@
 
 
 
-### 🌱 Goals for 2026
+## 🌱 Goals for 2026
 
 <table align="right">
   <tr>
     <td colspan="2" align="center">
-      <h3><b>📖 Read My Published Book</b></h3>
+      <h3>📖 Read My Published Book</h3>
       <a href="https://www.amazon.com/dp/B0H6BDX44G">
-        <img src="./Assets/audiobook.svg" alt="ZEROTH Book Cover" width="80" />
+        <img src="/Assets/audiobook.svg" alt="ZEROTH Series Book" width="100" />
       </a>
-      <p><b>ZEROTH Series</b><br><sub>Read my latest tech book on Deep Learning</sub></p>
+      <br/><br/>
+      <b>ZEROTH Series</b><br/>
+      <i><sub>My latest tech book on Deep Learning</sub></i>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
+    <td width="50%" align="center">
       <a href="https://www.amazon.com/dp/B0H6BDX44G">
         <img src="https://img.shields.io/badge/Amazon.com-Global-FF9900?style=for-the-badge&logo=amazon&logoColor=white" alt="Amazon Global" />
       </a>
     </td>
-    <td align="center" width="50%">
+    <td width="50%" align="center">
       <a href="https://www.amazon.in/dp/B0H6BDX44G">
         <img src="https://img.shields.io/badge/Amazon.in-India-232F3E?style=for-the-badge&logo=amazon&logoColor=FF9900" alt="Amazon India" />
       </a>
@@ -83,15 +85,17 @@
   </tr>
 </table>
 
+
 - [ ] 🏆 Participate in **10+ Hackathons** and **win 2+**
 - [ ] 💼 Land internships at **2+ top tech companies**
 - [ ] 🛠️ Build **30+ impactful projects**
 - [x] 🤖 Explore **AI × CyberSecurity** innovations
-- [x] 📚 Publish a **technical book on Amazon**(ZEROTH Series)
+- [x] 📚 Publish a **technical book on Amazon** (ZEROTH Series)
 - [ ] 🌐 Contribute to **Open Source** projects
 - [ ] 📈 Scale **Festivity Flippers** into a real startup
 - [ ] ✍️ Launch my **personal tech blog/portfolio**
 - [ ] 🚀 Complete **#100DaysOfCode (Level 2)**
+
 
 ### 💭 Ask me about
 
