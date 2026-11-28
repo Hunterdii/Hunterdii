@@ -18,7 +18,7 @@
       <a href="https://twitter.com/HetPate94938685"><img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/twitter.png?raw=true" width="60"></a>
     </td>
     <td align="center" width="60">
-      <a href="https://www.youtube.com/@alpharoman9602"><img src="https://github.com/Hunterdii/Hunterdii/blob/main/Images/youtube-icon.png" height="33" width="100"></a>
+      <a href="https://www.youtube.com/@alpharoman9602"><img src="Assets/youtube-icon.png" height="33" width="100"></a>
     </td>
     <td align="center" width="60">
       <a href="https://discord.com/channels/1106636869795590254/1106636869795590257"><img src="https://user-images.githubusercontent.com/29790345/184599637-8ba21112-adc2-400a-8931-b071b74fb2a7.png?raw=true" height="80" width="84"></a>
@@ -36,7 +36,7 @@
 </p></h2>
 <!--💻Big SVG Coding-->
   <a href="https://github.com/Hunterdii">
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="300"></a>
+<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="255"></a>
 
 <!--💫 About Me-->
 
@@ -56,17 +56,42 @@
 * **Festivity Flippers (My StartUp)** 🚀
 
 
+
 ### 🌱 Goals for 2026
 
+<table align="right">
+  <tr>
+    <td colspan="2" align="center">
+      <h3><b>📖 Read My Published Book</b></h3>
+      <a href="https://www.amazon.com/dp/B0H6BDX44G">
+        <img src="./Assets/audiobook.svg" alt="ZEROTH Book Cover" width="80" />
+      </a>
+      <p><b>ZEROTH Series</b><br><sub>Read my latest tech book on Deep Learning</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.amazon.com/dp/B0H6BDX44G">
+        <img src="https://img.shields.io/badge/Amazon.com-Global-FF9900?style=for-the-badge&logo=amazon&logoColor=white" alt="Amazon Global" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.amazon.in/dp/B0H6BDX44G">
+        <img src="https://img.shields.io/badge/Amazon.in-India-232F3E?style=for-the-badge&logo=amazon&logoColor=FF9900" alt="Amazon India" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-- [ ] 🏆 Participate in **10+ Hackathons** and **win 2+**  
-- [ ] 💼 Land internships at **2+ top tech companies**  
-- [ ] 🛠️ Build **30+ impactful projects**  
-- [x] 🤖 Explore **AI × CyberSecurity** innovations  
-- [ ] 🌐 Contribute to **Open Source** projects  
-- [ ] 📈 Scale **Festivity Flippers** into a real startup  
+- [ ] 🏆 Participate in **10+ Hackathons** and **win 2+**
+- [ ] 💼 Land internships at **2+ top tech companies**
+- [ ] 🛠️ Build **30+ impactful projects**
+- [x] 🤖 Explore **AI × CyberSecurity** innovations
+- [x] 📚 Publish a **technical book on Amazon**(ZEROTH Series)
+- [ ] 🌐 Contribute to **Open Source** projects
+- [ ] 📈 Scale **Festivity Flippers** into a real startup
 - [ ] ✍️ Launch my **personal tech blog/portfolio**
-- [ ] 🚀 Complete **#100DaysOfCode (Level 2)**  
+- [ ] 🚀 Complete **#100DaysOfCode (Level 2)**
 
 ### 💭 Ask me about
 
@@ -347,15 +372,17 @@
 <b>Note:</b> Top languages only hint at the colorful palette of coding languages I've explored. Yet, they're like a trailer to an epic movie, teasing the excitement of what lies beneath the surface. Dive deeper, and you'll discover the mastery and artistry I bring to each line of code, painting vibrant solutions with finesse.
 
 <!--📈ACTIVITYGRAPH -->
-<!-- <h3>📈 Activity Graph </h3>
+ <h3>📈 Activity Graph </h3>
 
 <table width="100">
         <tr border="0">
       <td align='center' width="1010">
   <img  align="center"  src="https://github-readme-activity-graph.vercel.app/graph/?username=Hunterdii&theme=github-dark&hide_border=true&area=true" img alt="Hunterdii's Activity Graph"/>
 </td>
-</tr> -->
-<!-- </table> -->
+</tr>
+
+
+</table>
 <!--🏗️ Contributions (3D View)-->
 <h3>🏗️ Contributions (3D View) </h3> 
 <div align="center">
@@ -498,7 +525,11 @@ fun_fact = "There are two ways to write error-free programs; only the third one 
 
  <em> 😊<b>  I enjoy making new connections ,</b> so feel free to <b>reach out if you'd like to chat further!</b>  <a href="https://github.com/sponsors/Hunterdii">
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"></em></a>
+
+
 </br>
+<br/>
+
 
 <div align="left">
   <h2><b>👀 Visitor Count</b></h2>
