@@ -125,9 +125,10 @@
   <img align="center" src="https://raw.githubusercontent.com/Hunterdii/GitHub-Terminal/refs/heads/master/github_stats.svg"
 </p></a>
 
+
 <!--📘 Check Out My Open Source Work-->
 
-<!-- <details open> 
+<details open> 
   <summary>
      <h2>  <a href="https://github.com/Hunterdii">
     <img src="https://github.com/user-attachments/assets/839a5b5b-14e8-4474-82d7-07215c6e4901" height="37px"></a>
@@ -138,18 +139,21 @@
   </a>
   </summary>
 
-<a href="https://github.com/sponsors/Hunterdii/">
+<div align="center">
+  <a href="https://github.com/sponsors/Hunterdii/">
     <img alt="More about my sponsorship tiers" title="Sponsorship Tiers" src="https://custom-icon-badges.demolab.com/badge/-More%20About%20My%20Sponsorship%20Tiers-1F222E?style=for-the-badge&logoColor=Teal&logo=link-external"/>
-  </a>
+  </a><br/><br/>
+</div>
+  
 <p align="left">
-    <a href="https://github.com/Hunterdii/GeeksforGeeks-POTD">
-    <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hunterdii&repo=GeeksforGeeks-POTD&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=false" alt="GeeksforGeeks-POTD"></a>
-    <a href="https://github.com/Hunterdii/Smart-AI-Resume-Analyzer"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hunterdii&repo=Smart-AI-Resume-Analyzer&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=false" alt="Smart-AI-Resume-Analyzer"></a>
-   <a href="https://github.com/Hunterdii/tryhackme-free-rooms"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hunterdii&repo=tryhackme-free-rooms&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=false" alt="tryhackme-free-rooms"></a>
-    <a href="https://github.com/Hunterdii/Awesome-Hacking"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Hacking&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=false" alt="Awesome-Hacking"></a>
-       <a href="https://github.com/Hunterdii/30-Days-Of-Rust"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hunterdii&repo=30-Days-Of-Rust&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=false" alt="30-Days-Of-Rust"></a>
-       <a href="https://github.com/Hunterdii/Awesome-Java"><img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Java&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=false" alt="Awesome-Java"></a>
-</p> -->
+    <a href="https://github.com/Hunterdii/Smart-AI-Resume-Analyzer"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Smart-AI-Resume-Analyzer&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="Smart-AI-Resume-Analyzer"></a>
+   <a href="https://github.com/Hunterdii/tryhackme-free-rooms"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=tryhackme-free-rooms&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="tryhackme-free-rooms"></a>
+    <a href="https://github.com/Hunterdii/Awesome-Hacking"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Hacking&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="Awesome-Hacking"></a>
+       <a href="https://github.com/Hunterdii/30-Days-Of-Rust"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=30-Days-Of-Rust&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="30-Days-Of-Rust"></a>
+       <a href="https://github.com/Hunterdii/Awesome-Java"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Java&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="Awesome-Java"></a>
+    <a href="https://github.com/Hunterdii/weight-space-programming-explained">
+    <img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=weight-space-programming-explained&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="weight-space-programming-explained"></a>
+</p>
 
 <div align="center">
   <a href="https://github.com/Hunterdii?tab=repositories&sort=stargazers">
@@ -381,7 +385,7 @@
 <table width="100">
         <tr border="0">
       <td align='center' width="1010">
-  <img  align="center"  src="https://github-readme-activity-graph.vercel.app/graph/?username=Hunterdii&theme=github-dark&hide_border=true&area=true" img alt="Hunterdii's Activity Graph"/>
+  <img  align="center"  src="https://github-readme-activity-graph-psi-sage.vercel.app/graph/?username=Hunterdii&theme=github-dark&hide_border=true&area=true" img alt="Hunterdii's Activity Graph"/>
 </td>
 </tr>
 
