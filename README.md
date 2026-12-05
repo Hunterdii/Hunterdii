@@ -144,16 +144,15 @@
     <img alt="More about my sponsorship tiers" title="Sponsorship Tiers" src="https://custom-icon-badges.demolab.com/badge/-More%20About%20My%20Sponsorship%20Tiers-1F222E?style=for-the-badge&logoColor=Teal&logo=link-external"/>
   </a><br/><br/>
 </div>
-  
-<p align="left">
-    <a href="https://github.com/Hunterdii/Smart-AI-Resume-Analyzer"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Smart-AI-Resume-Analyzer&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="Smart-AI-Resume-Analyzer"></a>
-   <a href="https://github.com/Hunterdii/tryhackme-free-rooms"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=tryhackme-free-rooms&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="tryhackme-free-rooms"></a>
-    <a href="https://github.com/Hunterdii/Awesome-Hacking"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Hacking&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="Awesome-Hacking"></a>
-       <a href="https://github.com/Hunterdii/30-Days-Of-Rust"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=30-Days-Of-Rust&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="30-Days-Of-Rust"></a>
-       <a href="https://github.com/Hunterdii/Awesome-Java"><img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Java&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="Awesome-Java"></a>
-    <a href="https://github.com/Hunterdii/weight-space-programming-explained">
-    <img width="350" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=weight-space-programming-explained&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true" alt="weight-space-programming-explained"></a>
+  <p align="left">
+    <a href="https://github.com/Hunterdii/Smart-AI-Resume-Analyzer"><img width="278" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Smart-AI-Resume-Analyzer&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true&v=4" alt="Smart-AI-Resume-Analyzer"></a>
+    <a href="https://github.com/Hunterdii/tryhackme-free-rooms"><img width="278" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=tryhackme-free-rooms&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true&v=4" alt="tryhackme-free-rooms"></a>
+    <a href="https://github.com/Hunterdii/Awesome-Hacking"><img width="278" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Hacking&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true&v=4" alt="Awesome-Hacking"></a>
+    <a href="https://github.com/Hunterdii/30-Days-Of-Rust"><img width="278" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=30-Days-Of-Rust&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true&v=4" alt="30-Days-Of-Rust"></a>
+    <a href="https://github.com/Hunterdii/Awesome-Java"><img width="278" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=Awesome-Java&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true&v=4" alt="Awesome-Java"></a>
+    <a href="https://github.com/Hunterdii/weight-space-programming-explained"><img width="278" src="https://github-readme-stats-two-xi-36.vercel.app/api/pin/?username=Hunterdii&repo=weight-space-programming-explained&theme=github_dark&border_color=02D892&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&show_icons=true&v=4" alt="weight-space-programming-explained"></a>
 </p>
+
 
 <div align="center">
   <a href="https://github.com/Hunterdii?tab=repositories&sort=stargazers">
